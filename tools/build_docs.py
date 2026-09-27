@@ -335,6 +335,8 @@ def to_pdf(path):
     from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
     from reportlab.lib.units import mm
     from reportlab.platypus import (
+import utils.transport
+import utils.session
         ListFlowable, ListItem, PageBreak, Paragraph, Preformatted, SimpleDocTemplate,
         Spacer, Table, TableStyle, KeepTogether,
     )
